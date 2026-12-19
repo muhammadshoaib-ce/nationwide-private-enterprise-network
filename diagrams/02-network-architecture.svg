@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="980" height="540" fill="#ffffff"/>
+<defs>
+<marker id="ar" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 z" fill="#1f2937"/></marker>
+<marker id="arg" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 z" fill="#047857"/></marker>
+<marker id="arb" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 z" fill="#2563eb"/></marker>
+</defs>
+<text x="490.0" y="32" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">Network Architecture</text>
+<text x="490.0" y="56" font-size="14" fill="#6b7280" text-anchor="middle">One router and one switch per office, joined by a five link WAN ring</text>
+<rect x="12" y="84" width="956" height="76" rx="7" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+<rect x="12" y="182" width="956" height="60" rx="7" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1.2"/>
+<rect x="12" y="252" width="956" height="126" rx="7" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.2"/>
+<text x="22" y="100" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">WAN</text>
+<text x="22" y="197" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">ACCESS</text>
+<text x="22" y="268" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">VLANs</text>
+<line x1="259" y1="122" x2="296" y2="122" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="414" y1="122" x2="451" y2="122" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="569" y1="122" x2="606" y2="122" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<line x1="724" y1="122" x2="761" y2="122" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<path d="M 200 99 C 200 66, 820 66, 820 99" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="448.0" y="60" width="124" height="19" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="510.0" y="74" font-size="12" fill="#dc2626" text-anchor="middle">ring closes here</text>
+<rect x="141.0" y="99.0" width="118" height="46" rx="23" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="200" y="118" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="bold">PSH-R</text>
+<text x="200" y="135" font-size="11.5" fill="#6b7280" text-anchor="middle">2911</text>
+<line x1="200" y1="145" x2="200" y2="190" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+<rect x="134.0" y="190.0" width="132" height="44" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.8"/>
+<text x="200" y="208" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="bold">PSH-SW</text>
+<text x="200" y="225" font-size="11.5" fill="#6b7280" text-anchor="middle">2960-24TT</text>
+<line x1="200" y1="234" x2="200" y2="268" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="136.0" y="266.5" width="128" height="23" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="200" y="282.5" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">VLAN 10 STAFF</text>
+<rect x="136.0" y="292.5" width="128" height="23" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<text x="200" y="308.5" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold">VLAN 20 FINANCE</text>
+<rect x="136.0" y="318.5" width="128" height="23" rx="11" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.3"/>
+<text x="200" y="334.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold">VLAN 99 MGMT</text>
+<text x="200" y="398" font-size="13.5" fill="#6b7280" text-anchor="middle">Peshawar</text>
+<rect x="296.0" y="99.0" width="118" height="46" rx="23" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="355" y="118" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="bold">ISB-R</text>
+<text x="355" y="135" font-size="11.5" fill="#6b7280" text-anchor="middle">2911</text>
+<line x1="355" y1="145" x2="355" y2="190" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+<rect x="289.0" y="190.0" width="132" height="44" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.8"/>
+<text x="355" y="208" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="bold">ISB-SW</text>
+<text x="355" y="225" font-size="11.5" fill="#6b7280" text-anchor="middle">2960-24TT</text>
+<line x1="355" y1="234" x2="355" y2="268" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="291.0" y="266.5" width="128" height="23" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="355" y="282.5" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">VLAN 10 STAFF</text>
+<rect x="291.0" y="292.5" width="128" height="23" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<text x="355" y="308.5" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold">VLAN 20 FINANCE</text>
+<rect x="291.0" y="318.5" width="128" height="23" rx="11" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+<text x="355" y="334.5" font-size="11" fill="#d97706" text-anchor="middle" font-weight="bold">VLAN 30 SERVERS</text>
+<rect x="291.0" y="344.5" width="128" height="23" rx="11" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.3"/>
+<text x="355" y="360.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold">VLAN 99 MGMT</text>
+<text x="355" y="398" font-size="13.5" fill="#6b7280" text-anchor="middle">Islamabad</text>
+<rect x="451.0" y="99.0" width="118" height="46" rx="23" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="510" y="118" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="bold">LHR-R</text>
+<text x="510" y="135" font-size="11.5" fill="#6b7280" text-anchor="middle">2911</text>
+<line x1="510" y1="145" x2="510" y2="190" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+<rect x="444.0" y="190.0" width="132" height="44" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.8"/>
+<text x="510" y="208" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="bold">LHR-SW</text>
+<text x="510" y="225" font-size="11.5" fill="#6b7280" text-anchor="middle">2960-24TT</text>
+<line x1="510" y1="234" x2="510" y2="268" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="446.0" y="266.5" width="128" height="23" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="510" y="282.5" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">VLAN 10 STAFF</text>
+<rect x="446.0" y="292.5" width="128" height="23" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<text x="510" y="308.5" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold">VLAN 20 FINANCE</text>
+<rect x="446.0" y="318.5" width="128" height="23" rx="11" fill="#fee2e2" stroke="#dc2626" stroke-width="1.3"/>
+<text x="510" y="334.5" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold">VLAN 40 CUSTOMER</text>
+<rect x="446.0" y="344.5" width="128" height="23" rx="11" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.3"/>
+<text x="510" y="360.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold">VLAN 99 MGMT</text>
+<text x="510" y="398" font-size="13.5" fill="#6b7280" text-anchor="middle">Lahore</text>
+<rect x="606.0" y="99.0" width="118" height="46" rx="23" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="665" y="118" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="bold">KHI-R</text>
+<text x="665" y="135" font-size="11.5" fill="#6b7280" text-anchor="middle">2911</text>
+<line x1="665" y1="145" x2="665" y2="190" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+<rect x="599.0" y="190.0" width="132" height="44" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.8"/>
+<text x="665" y="208" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="bold">KHI-SW</text>
+<text x="665" y="225" font-size="11.5" fill="#6b7280" text-anchor="middle">2960-24TT</text>
+<line x1="665" y1="234" x2="665" y2="268" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="601.0" y="266.5" width="128" height="23" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="665" y="282.5" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">VLAN 10 STAFF</text>
+<rect x="601.0" y="292.5" width="128" height="23" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<text x="665" y="308.5" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold">VLAN 20 FINANCE</text>
+<rect x="601.0" y="318.5" width="128" height="23" rx="11" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+<text x="665" y="334.5" font-size="11" fill="#d97706" text-anchor="middle" font-weight="bold">VLAN 30 SERVERS</text>
+<rect x="601.0" y="344.5" width="128" height="23" rx="11" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.3"/>
+<text x="665" y="360.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold">VLAN 99 MGMT</text>
+<text x="665" y="398" font-size="13.5" fill="#6b7280" text-anchor="middle">Karachi</text>
+<rect x="761.0" y="99.0" width="118" height="46" rx="23" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="820" y="118" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="bold">QTA-R</text>
+<text x="820" y="135" font-size="11.5" fill="#6b7280" text-anchor="middle">2911</text>
+<line x1="820" y1="145" x2="820" y2="190" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+<rect x="754.0" y="190.0" width="132" height="44" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.8"/>
+<text x="820" y="208" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="bold">QTA-SW</text>
+<text x="820" y="225" font-size="11.5" fill="#6b7280" text-anchor="middle">2960-24TT</text>
+<line x1="820" y1="234" x2="820" y2="268" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="756.0" y="266.5" width="128" height="23" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="820" y="282.5" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">VLAN 10 STAFF</text>
+<rect x="756.0" y="292.5" width="128" height="23" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<text x="820" y="308.5" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold">VLAN 20 FINANCE</text>
+<rect x="756.0" y="318.5" width="128" height="23" rx="11" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.3"/>
+<text x="820" y="334.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold">VLAN 99 MGMT</text>
+<text x="820" y="398" font-size="13.5" fill="#6b7280" text-anchor="middle">Quetta</text>
+<rect x="40" y="416" width="900" height="79" rx="6" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="54" y="443" font-size="13" fill="#1f2937" text-anchor="start">Every office has the same structure. Only Islamabad and Karachi have VLAN 30 for servers,</text>
+<text x="54" y="462" font-size="13" fill="#1f2937" text-anchor="start">and only Lahore has VLAN 40 for the customer organisation.</text>
+<text x="54" y="481" font-size="13" fill="#1f2937" text-anchor="start">Each router connects to its switch with one 802.1Q trunk, and to two neighbours with serial WAN links.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxN2RjYzgzOC02NDQxLTRiMTItOThiMy1mYzY1ODU2ZTIyMmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMMENMy1ec6NkaEhfy9XZ9YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2YzQxNTFmNS0yYzdiLTQwYTAtODkwYS04YzdmOWE5MWI1MzJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5HyOXgb053LrzBJDoNVcEQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggc8qtWnvHMbTidtXoMK4HTmdeLcdE11/FhVAomxIrrMekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNbk649TnAg2Us/0fYqQcVMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBACxfL649cWnR660Aw+Zzww9AO3K5RZaSNKfjvNaH22ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS2FZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3ZGNjODM4LTY0NDEtNGIxMi05OGIzLWZjNjU4NTZlMjIyYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA2NDM1OWEzLWI4Y2EtNGFjYi1hOWEzLTVhMzBjMzhlOGE0OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBzyq1ae8cxtOJ21egwrgdOZ14tx0TXX8WFUCibEiusx6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgguoCGdcwcmK0LvaGaN3HZigyUSPNTckn4fG9LDW4BxsaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgge/1tU23nG7Mo0LKkROt5N3hvhaZ/lCXwotW9f1K+0b90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKxYDXDClw0Z2HzecZmjccpqSOud6li8t8vMRNxeYi63LAAF8R3frMe1uB8Ol28QO36bt480QuigR3zNdWh3hv8=</c2pa:manifest></metadata></svg>
